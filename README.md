@@ -6,6 +6,25 @@ ALDO / BSRM hackathon project: screen unusual return patterns, investigate their
 
 [Team workflow](docs/TEAM_WORKFLOW.md) · [UI guide](docs/UI_WORKSPACE.md) · [AWS setup](docs/AWS_SETUP.md) · [Final demo](docs/FINAL_DEMO.md) · [Architecture](docs/ARCHITECTURE.md)
 
+## My Contribution
+
+**Weiwei (Cathy) Xu | Experience & Demo Lead**
+
+### Product Experience & Business Analytics
+- Contributed to defining the retail return investigation problem and business use cases.
+- Co-designed the three-stage AI investigation workflow.
+- Contributed to product experience and user journey design.
+- Connected generative AI capabilities with practical retail decision-making.
+
+### Presentation & Product Demonstration
+- Developed the final pitch deck.
+- Led the product demonstration.
+- Communicated the solution's business value and practical applications.
+
+### Team Collaboration
+This was a collaborative ALDO / BSRM Generative AI Hackathon project. My primary responsibilities focused on product experience, business analysis, and presentation rather than core software development. The technical implementation represents the collective work of the team.
+
+
 ## Quick start without AWS
 
 Python 3.11 or 3.12 is supported; CI uses 3.12.
